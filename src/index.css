@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F5F1E9;
+  --color-charcoal: #252422;
+  --color-sand: #C8B99F;
+  --color-gold: #B49A70;
+  --color-white: #FFFFFF;
+
+  --font-serif-en: "Cormorant Garamond", Georgia, serif;
+  --font-sans-en: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans-ar: "Cairo", system-ui, sans-serif;
+  --font-serif-ar: "Amiri", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F1E9;
+    color: #252422;
+  }
+
+  html[dir="rtl"] body {
+    font-family: var(--font-sans-ar);
+  }
+
+  html[dir="ltr"] body {
+    font-family: var(--font-sans-en);
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif-en);
+}
+
+html[dir="rtl"] .font-editorial {
+  font-family: var(--font-serif-ar);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #eae4d8 25%, #f5f1e9 50%, #eae4d8 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite;
+}

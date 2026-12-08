@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="ivoryWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F1E9"/>
+      <stop offset="100%" stop-color="#E8E0D1"/>
+    </linearGradient>
+    <linearGradient id="basalt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D2C29"/>
+      <stop offset="50%" stop-color="#252422"/>
+      <stop offset="100%" stop-color="#191816"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B49A70"/>
+      <stop offset="100%" stop-color="#D4BE98"/>
+    </linearGradient>
+  </defs>
+  <!-- Warm Ivory Architectural Backsplash -->
+  <rect width="800" height="620" fill="url(#ivoryWall)"/>
+  <!-- Large-format tile grid -->
+  <line x1="0" y1="260" x2="800" y2="260" stroke="#C8B99F" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="266" y1="0" x2="266" y2="620" stroke="#C8B99F" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="533" y1="0" x2="533" y2="620" stroke="#C8B99F" stroke-width="1" stroke-opacity="0.5"/>
+  <!-- Upper Oak/Gold Minimalist Shelf -->
+  <rect x="90" y="210" width="620" height="14" fill="#C8B99F"/>
+  <rect x="90" y="224" width="620" height="3" fill="#B49A70" fill-opacity="0.5"/>
+  <!-- Minimalist Sculptural Vessels -->
+  <rect x="165" y="138" width="44" height="72" rx="4" fill="#252422"/>
+  <ellipse cx="245" cy="176" rx="22" ry="34" fill="#EAE4D8" stroke="#C8B99F" stroke-width="1.5"/>
+  <rect x="570" y="150" width="56" height="60" fill="#B49A70" fill-opacity="0.85"/>
+  <!-- Waterfall Charcoal Porcelain Kitchen Island -->
+  <rect x="110" y="480" width="580" height="34" fill="url(#basalt)"/>
+  <rect x="110" y="514" width="580" height="276" fill="#201F1D"/>
+  <!-- Porcelain Slab Veining on Waterfall Island -->
+  <path d="M130 495 C240 530, 310 610, 420 710" fill="none" stroke="#B49A70" stroke-width="1.8" stroke-opacity="0.45"/>
+  <path d="M480 482 C540 550, 610 620, 675 760" fill="none" stroke="#F5F1E9" stroke-width="1.2" stroke-opacity="0.28"/>
+  <rect x="110" y="480" width="580" height="2" fill="url(#goldAccent)"/>
+  <!-- Architectural Kitchen Floor -->
+  <rect y="790" width="800" height="210" fill="#DFD5C3"/>
+  <line x1="0" y1="790" x2="800" y2="790" stroke="#B49A70" stroke-width="1.2"/>
+  <line x1="400" y1="790" x2="400" y2="1000" stroke="#C8B99F" stroke-width="1.2"/>
+</svg>

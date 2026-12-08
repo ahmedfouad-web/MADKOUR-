@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bgWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F4EC"/>
+      <stop offset="60%" stop-color="#ECE5D6"/>
+      <stop offset="100%" stop-color="#DFD5C3"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8CCB7"/>
+      <stop offset="100%" stop-color="#C2B299"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D1BA92"/>
+      <stop offset="50%" stop-color="#B49A70"/>
+      <stop offset="100%" stop-color="#8E7650"/>
+    </linearGradient>
+    <linearGradient id="mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#EAE4D8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#C8B99F" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <!-- Bookmatched Marble Bathroom Wall -->
+  <rect width="800" height="720" fill="url(#bgWall)"/>
+  <!-- Subtle Bookmatched Veins -->
+  <path d="M400 0 C320 180, 210 260, 80 420 C20 500, 10 610, 0 720" fill="none" stroke="#B49A70" stroke-width="2" stroke-opacity="0.32"/>
+  <path d="M400 0 C480 180, 590 260, 720 420 C780 500, 790 610, 800 720" fill="none" stroke="#B49A70" stroke-width="2" stroke-opacity="0.32"/>
+  <path d="M400 120 C350 280, 260 390, 140 620" fill="none" stroke="#8C8272" stroke-width="1.2" stroke-opacity="0.25"/>
+  <path d="M400 120 C450 280, 540 390, 660 620" fill="none" stroke="#8C8272" stroke-width="1.2" stroke-opacity="0.25"/>
+  <line x1="400" y1="0" x2="400" y2="720" stroke="#C8B99F" stroke-width="1" stroke-opacity="0.4"/>
+  <!-- Architectural Arch Mirror with Muted Gold Frame -->
+  <path d="M265 440 L265 250 A135 135 0 0 1 535 250 L535 440 Z" fill="url(#mirrorGlass)" stroke="url(#brass)" stroke-width="4"/>
+  <!-- Soft Indirect Halo -->
+  <path d="M260 442 L260 250 A140 140 0 0 1 540 250 L540 442" fill="none" stroke="#FFFDF8" stroke-width="6" stroke-opacity="0.55"/>
+  <!-- Brushed Brass Wall Faucet -->
+  <rect x="388" y="470" width="24" height="12" rx="2" fill="url(#brass)"/>
+  <path d="M400 476 L400 508 Q400 518 412 518" fill="none" stroke="url(#brass)" stroke-width="6" stroke-linecap="round"/>
+  <!-- Sculptural Stone Basin & Vanity Plinth -->
+  <rect x="170" y="540" width="460" height="34" fill="#F5F1E9" stroke="#C8B99F" stroke-width="1.5"/>
+  <rect x="190" y="574" width="420" height="146" fill="#252422"/>
+  <line x1="400" y1="574" x2="400" y2="720" stroke="#3D3B37" stroke-width="1.5"/>
+  <!-- Honed Porcelain Bathroom Floor -->
+  <rect y="720" width="800" height="280" fill="url(#floorGrad)"/>
+  <line x1="0" y1="720" x2="800" y2="720" stroke="#B49A70" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="200" y1="720" x2="110" y2="1000" stroke="#A6977D" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="400" y1="720" x2="400" y2="1000" stroke="#A6977D" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="600" y1="720" x2="690" y2="1000" stroke="#A6977D" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="0" y1="840" x2="800" y2="840" stroke="#A6977D" stroke-width="1" stroke-opacity="0.4"/>
+</svg>
